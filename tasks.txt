@@ -1,0 +1,4 @@
+# tasks.txt
+# This file stores your tasks.
+Example 
+Tasks like Groceries 
